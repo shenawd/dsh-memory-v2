@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory v2",
+    "description": "Local long-term memory tools (Host-only): memory_v2_remember / recall / observe_session / compact / shrink. Cold start stays unconfirmed until the user explicitly confirms; each state lives in its own memory-v2 directory and never touches other memory stores.",
+    "detail": "docs/DETAIL.md"
+  }
+}

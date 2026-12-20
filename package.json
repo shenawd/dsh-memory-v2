@@ -1,0 +1,53 @@
+{
+  "name": "dsh-memory-v2",
+  "version": "0.1.0",
+  "description": "Host-only local long-term memory tools for DSH: budgeted lexical recall, crash-safe JSONL storage, cold-start confirmation, session gates and a Python worker managed by Node.js.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "memory_v2_worker.py",
+    "memory_v2",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md",
+    ".gitignore",
+    "CHANGELOG.md",
+    "LICENSE",
+    "test/plugin_selftest.mjs",
+    "examples/synthetic_demo.py"
+  ],
+  "scripts": {
+    "test": "node test/plugin_selftest.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh",
+    "memory",
+    "local-first",
+    "agent-memory",
+    "plugin"
+  ],
+  "author": "dsh-memory-v2 contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shenawd/dsh-memory-v2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

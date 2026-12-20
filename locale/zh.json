@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory v2 记忆",
+    "description": "本地长期记忆工具（Host-only）：memory_v2_remember / recall / observe_session / compact / shrink；冷启动门默认未确认，需用户显式确认后逐插件恢复；每次调用只走独立 memory-v2 状态目录，不碰其他记忆库。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+# dsh-memory-v2 · Host-only memory_v2 tools (public package)
+# Registers memory_v2_* Host tools only; no UI page/sidebar; never touches other memory stores.
+- insert:
+    - id: dsh-memory-v2
+      name: 'dsh-memory-v2'
+      config: {}
